@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: NETFLIX
+    schema: RAW
+    tables:
+      - name: r_movies
+        identifier: raw_movies
+        description: List of movies of Netflix
+        columns:
+          - name: movie_id
+            description: Primary key for Raw Movie
+            # tests:
+            #   - unique
+            #   - not_null
